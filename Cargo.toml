@@ -1,7 +1,8 @@
 [package]
-name = "minigrep-wise"
+name = "minigrep_wise"
 version = "0.1.0"
 edition = "2024"
 description = "This is an implementation of the minigrep project from the rust book project"
+repository = "https://github.com/wiseman-umanah/minigrep.git"
 
 [dependencies]

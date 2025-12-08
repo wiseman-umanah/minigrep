@@ -10,7 +10,7 @@ use std::io::prelude::*;
 /// Config struct to define how arguments are behind structed
 /// # Example
 /// ```
-/// use minigrep::Config;
+/// use minigrep_wise::Config;
 /// let data = Config {
 ///             query: "hello".to_string(),
 ///             filename:"poem.txt".to_string(),
@@ -77,7 +77,7 @@ pub fn run(config: Config) -> Result<(), Box<dyn Error>> {
 /// Handles the search logic for case sensitive file content search
 /// # Example
 /// ```
-/// use minigrep::search;
+/// use minigrep_wise::search;
 /// let query = "duct";
 /// let contents = "Rust:\nsafe, fast, productive.\nPick three.";
 /// assert_eq!(vec!["safe, fast, productive."], search(query, contents));
@@ -92,7 +92,7 @@ pub fn search<'a>(query: &str, contents: &'a str) -> Vec<&'a str> {
 /// Handles the search logic for case insenstive file content search
 /// # Example
 /// ```
-/// use minigrep::search_case_insensitive;
+/// use minigrep_wise::search_case_insensitive;
 /// let query = "duct";
 /// let contents = "Rust:\nsafe, fast, productive.\nPick three.";
 /// assert_eq!(vec!["safe, fast, productive."], search_case_insensitive(query, contents));

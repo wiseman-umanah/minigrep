@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "minigrep-wise"
+name = "minigrep_wise"
 version = "0.1.0"
